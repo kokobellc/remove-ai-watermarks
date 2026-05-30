@@ -1,0 +1,44 @@
+# Dependencies
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# Environment secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test results
+data/results/
+
+# SynthID corpus reference fills (synthetic black/white calibration tiles,
+# regenerable; the labeled pos/neg/cleaned images ARE tracked, see README)
+data/synthid_corpus/refs/
+
+# Reference materials
+_refs/
+
+# Downloaded model weights
+yolov8n.pt
+.coverage
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# Doubao watermark calibration (local only; ship only the derived alpha-map asset).
+# Synthetic seeds + raw Doubao captures are regenerable and not committed.
+# Non-ours reference artifacts go in any _refs/ dir (already ignored above): usable
+# locally for bootstrap/validation, never redistributed in the repo.
+data/doubao_capture/seeds/
+data/doubao_capture/captures/
