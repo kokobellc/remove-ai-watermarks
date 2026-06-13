@@ -47,12 +47,12 @@ gpu = [
     # ``RobertaProcessing.__new__() got an unexpected keyword argument 'cls'``.
     # Cap tokenizers to the stable 0.22 line (transformers 5.x accepts
     # >=0.22,<=0.23.0) so the rc is excluded while SDXL still loads.
-    "transformers>=5,<6",
+    "transformers>=5.12.0,<6",
     "tokenizers>=0.22,<0.23",
-    "accelerate>=0.25.0",
+    "accelerate>=1.14.0",
     "controlnet-aux>=0.0.9",
     "safetensors",
-    "ultralytics>=8.0.0",
+    "ultralytics>=8.4.66",
     "color-matcher>=0.5.0",
 ]
 # Open invisible-watermark (imwatermark) decoder for detecting the DWT-DCT
@@ -78,13 +78,13 @@ trustmark = [
 # eraser backend needs none of this.
 lama = [
     "onnxruntime>=1.16.0",
-    "huggingface-hub>=0.20.0",
+    "huggingface-hub>=1.19.0",
 ]
 dev = [
     "pytest>=8.0.0",
     "pytest-cov>=4.1.0",
-    "ruff>=0.4.0",
-    "pyright>=1.1.0",
+    "ruff>=0.15.17",
+    "pyright>=1.1.410",
     "invisible-watermark>=0.2.0",
 ]
 all = ["remove-ai-watermarks[gpu,detect,trustmark,lama,dev]"]
